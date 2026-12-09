@@ -1,0 +1,7 @@
+<!-- HIVE CONNECTED INVESTIGATIONS CARD — insert inside the Across the Hive / More Data Center Reporting section -->
+<a href="hive-watch-connections.html" style="display:block;max-width:1100px;margin:22px auto;padding:22px;background:#EDE7D8;border:1px solid #A9822F;border-left:7px solid #A9822F;text-decoration:none;color:#14213D;font-family:Georgia,serif">
+  <small style="font:12px monospace;letter-spacing:1px;color:#755824">UTAH HIVE POLITICS · RESEARCH COMPANION</small>
+  <strong style="display:block;font-size:24px;margin:8px 0">Utah Data Center Watch — Follow the Connections</strong>
+  <span>Project and company registers, permit records, public financing questions and GRAMA request templates. Existing Data Centers case-file numbers and articles stay here.</span>
+  <span style="display:block;margin-top:10px;font:12px monospace;color:#755824">Explore connected investigations →</span>
+</a>

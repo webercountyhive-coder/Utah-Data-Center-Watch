@@ -1,0 +1,17 @@
+UTAH HIVE POLITICS — CONNECTED DATA CENTERS REVIEW PACKAGE
+
+Goal: preserve both existing websites and existing DC case-file classification codes while connecting published reporting with working research tools.
+
+A. Utah-Data-Center-Watch folder — upload its CONTENTS to the ROOT of the EXISTING Utah-Data-Center-Watch GitHub repo. Replace only corresponding page files; do not delete other repo files. Adds 'Connected investigations' nav across website pages, a new related.html report directory, and a linked-investigations data register. Also includes the currently prepared Records Request Center files; if that center was already uploaded, compare with live versions before replacing.
+
+B. Data-Centers folder — upload ONLY hive-watch-connections.html to the ROOT of the EXISTING Data-Centers GitHub repo, then edit the existing Data-Centers index.html and paste the card from PASTE-CARD-IN-INDEX.html.txt under "Across the Hive". DO NOT REPLACE Data-Centers/index.html or any published case files.
+
+No Master Index change is included. Existing article numbers remain unchanged. No GitHub changes were made by creating this ZIP.
+
+Check these after approval/upload:
+ https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html
+ https://webercountyhive-coder.github.io/Data-Centers/hive-watch-connections.html
+ https://webercountyhive-coder.github.io/Data-Centers/
+ https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/
+
+See EDITORIAL-UPDATE-AUDIT.txt for specific fact corrections and checks needed before replacing files.

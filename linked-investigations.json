@@ -1,0 +1,74 @@
+[
+  {
+    "existing_case_code": "DC 000.02",
+    "title": "Stratos: Everything We’ve Reported",
+    "existing_url": "https://webercountyhive-coder.github.io/Data-Centers/stratos.html",
+    "watch_related_url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html",
+    "subject": "Stratos",
+    "action": "crosslink only; no change to original article"
+  },
+  {
+    "existing_case_code": "DC 300.02",
+    "title": "Meta Eagle Mountain — Part 1",
+    "existing_url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-meta-eagle-mountain.html",
+    "watch_related_url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html",
+    "subject": "Meta Eagle Mountain",
+    "action": "crosslink only; no change to original article"
+  },
+  {
+    "existing_case_code": "DC 300.03",
+    "title": "Meta Eagle Mountain — Part 2",
+    "existing_url": "https://webercountyhive-coder.github.io/Data-Centers/meta-eagle-mountain-gas-plant.html",
+    "watch_related_url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html",
+    "subject": "Meta Eagle Mountain",
+    "action": "crosslink only; no change to original article"
+  },
+  {
+    "existing_case_code": "See published case-file header",
+    "title": "Data Center Industry Money",
+    "existing_url": "https://webercountyhive-coder.github.io/Data-Centers/data-center-industry-money.html",
+    "watch_related_url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html",
+    "subject": "Industry money",
+    "action": "crosslink only; no change to original article"
+  },
+  {
+    "existing_case_code": "See published case-file header",
+    "title": "August 19, 2026 Hearing Docket",
+    "existing_url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-datacenters-docket.html",
+    "watch_related_url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html",
+    "subject": "Public hearings",
+    "action": "crosslink only; no change to original article"
+  },
+  {
+    "existing_case_code": "See published case-file header",
+    "title": "Bills Behind the Data Center Boom",
+    "existing_url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-datacenters-bills-docket.html",
+    "watch_related_url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html",
+    "subject": "Legislation",
+    "action": "crosslink only; no change to original article"
+  },
+  {
+    "existing_case_code": "See published case-file header",
+    "title": "Nuclear Projects and Data Centers",
+    "existing_url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-nuclear-projects.html",
+    "watch_related_url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html",
+    "subject": "Energy",
+    "action": "crosslink only; no change to original article"
+  },
+  {
+    "existing_case_code": "See published case-file header",
+    "title": "Statewide Power Requirements",
+    "existing_url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-statewide-power.html",
+    "watch_related_url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html",
+    "subject": "Energy",
+    "action": "crosslink only; no change to original article"
+  },
+  {
+    "existing_case_code": "See published case-file header",
+    "title": "National Math and Utah Data Centers",
+    "existing_url": "https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-national-math.html",
+    "watch_related_url": "https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/related.html",
+    "subject": "Jobs",
+    "action": "crosslink only; no change to original article"
+  }
+]

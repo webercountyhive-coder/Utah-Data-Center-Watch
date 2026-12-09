@@ -1,0 +1,26 @@
+HIVE CONNECTIONS & EDITORIAL UPDATE REVIEW — 2026-12-09
+
+WHAT IS READY IN THIS PACKAGE
+- Linked-investigation directory on each research site: Utah-Data-Center-Watch/related.html and Data-Centers/hive-watch-connections.html.
+- Cross-navigation added in Data Center Watch home, project, company, records, questions and request pages.
+- Source-backed correction on Watch companies.html: Prism Performance LLC is identified as a subsidiary of Google LLC in Beaver County's October 14, 2026 statutory notice. This is not independent proof of every beneficial owner or of all financial contracts.
+- Government agencies no longer misleadingly display a corporate 'beneficial owners' field in the Watch company/agency register.
+- Unverified case numbers in the new companion metadata are no longer presented as established DC catalog numbers. Original reporting numbers remain unchanged.
+
+CHECK BEFORE PUBLISHING
+- The existing Data Centers INDEX must not be replaced. Upload new hive-watch-connections.html then paste the new card into the existing Across the Hive section only.
+- Keep the existing DC 000 / DC 300 code system exactly as published in original articles. Do not assign new codes to companion directories without the editorial taxonomy.
+- Verify all live URLs after upload, and confirm GitHub Pages build settings in both repositories.
+- Confirm all initial relationships against primary records before changing from 'lead' to 'verified.'
+- For Prism/Google, maintain separate fields for applicant, parent relationship, landowner, operator, tenant and source; one documented role does not establish the others.
+- Check for changing permit decisions from December 2026; agenda postings alone are not evidence of signed agreements or completed approvals.
+- Existing project totals, capacity estimates and water figures are not interchangeable: annotate proposal vs. authorized vs. operational data.
+- Before replacing any HTML, compare current GitHub version against this package; files may have changed after snapshot.
+
+PRIMARY RESEARCH SOURCE FOR THE CORRECTION
+https://www.waterrights.utah.gov/data-centers/reports/land-use-notifications/Beaver_County_Prism_Performance_LLC_20261014.pdf
+
+NOT DONE
+- No edits to published Data Centers article bodies or their case codes.
+- No submission of public records requests.
+- No automatic GitHub upload or Master Index modification.
