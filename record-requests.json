@@ -1,0 +1,96 @@
+[
+  {
+    "id": "HGR-001",
+    "agency": "Milford City",
+    "short": "Signed Google / Prism reimbursement agreement",
+    "topic": "Financing",
+    "questions": [
+      "DCQ-024",
+      "DCQ-025",
+      "DCQ-026",
+      "DCQ-027"
+    ],
+    "source": "https://www.utah.gov/pmn/files/1514341.pdf",
+    "portal": "https://milfordcityutah.com/index.php/government/grama-requests",
+    "records": "The final executed agreement (if any) between Milford City and Prism Performance LLC or Google LLC concerning city cost reimbursements; all signed amendments, exhibits, approval records, payment requests, invoices, supporting cost documentation, receipts, accounting ledgers and reimbursement payments concerning the agreement, including records showing whether the proposed $250,000 threshold was changed.",
+    "period": "January 1, 2026 to the date this request is processed"
+  },
+  {
+    "id": "HGR-002",
+    "agency": "Beaver County",
+    "short": "Skyline, Pinnacle and Google permit decision files",
+    "topic": "Permits",
+    "questions": [
+      "DCQ-020",
+      "DCQ-023",
+      "DCQ-034",
+      "DCQ-035"
+    ],
+    "source": "https://www.utah.gov/pmn/sitemap/notice/1126090.html",
+    "portal": "https://archives.utah.gov/transparency-services/open-records-portal/",
+    "records": "For CUP 2026-16, CUP 2026-17 and CUP 2026-18: complete application packets and revisions, approved or denied permits and conditions, staff reports, infrastructure and cumulative-impact studies, official minutes, roll-call votes, meeting audio or video, written conflict-of-interest declarations, and any adopted decision letters.",
+    "period": "January 1, 2026 to the date this request is processed"
+  },
+  {
+    "id": "HGR-003",
+    "agency": "Beaver County",
+    "short": "UIPA and community benefit agreements",
+    "topic": "Public financing",
+    "questions": [
+      "DCQ-036",
+      "DCQ-037",
+      "DCQ-038"
+    ],
+    "source": "https://www.utah.gov/pmn/sitemap/notice/1126090.html",
+    "portal": "https://archives.utah.gov/transparency-services/open-records-portal/",
+    "records": "All executed or proposed community benefit agreements with Google LLC, Prism Performance LLC, Cobalt Critical Infrastructure LLC, or related data center applicants; adopted county resolutions, negotiating authorizations, drafts presented at open meetings, county impact estimates, payment schedules, guarantees, default remedies, and correspondence transmitting final agreement versions; and county-UIPA agreements and resolutions concerning the Mineral Mountains project area.",
+    "period": "January 1, 2023 to the date this request is processed"
+  },
+  {
+    "id": "HGR-004",
+    "agency": "Utah Inland Port Authority",
+    "short": "Mineral Mountains decisions and financial obligations",
+    "topic": "Authority / taxes",
+    "questions": [
+      "DCQ-036",
+      "DCQ-037",
+      "DCQ-038"
+    ],
+    "source": "https://www.utah.gov/pmn/sitemap/notice/1126090.html",
+    "portal": "https://archives.utah.gov/transparency-services/open-records-portal/",
+    "records": "Mineral Mountains project area board resolutions, approved project-area plans and amendments, adopted budgets, tax-increment forecasts and distribution schedules, executed participation agreements, county agreements, cost-reimbursement agreements, approved maps and meeting minutes reflecting decisions involving Beaver County data center proposals. Please identify any records still in draft form.",
+    "period": "January 1, 2023 to the date this request is processed"
+  },
+  {
+    "id": "HGR-005",
+    "agency": "Utah Division of Water Rights",
+    "short": "Data center water rights and reporting",
+    "topic": "Water",
+    "questions": [
+      "DCQ-008",
+      "DCQ-009",
+      "DCQ-011",
+      "DCQ-016",
+      "DCQ-017"
+    ],
+    "source": "https://waterrights.utah.gov/data-centers/reports/",
+    "portal": "https://waterrights.utah.gov/grama/",
+    "records": "Public water-right numbers, change applications, approved use authorizations, monitoring or water use reports, and publicly releasable correspondence concerning supply for the proposed Google/Prism, Skyline and Pinnacle data center projects in Beaver County, where these records are held by the Division. If project names cannot be searched, provide guidance on the legal water-right holders or location identifiers needed.",
+    "period": "January 1, 2023 to the date this request is processed"
+  },
+  {
+    "id": "HGR-006",
+    "agency": "Beaver County",
+    "short": "Infrastructure cost and developer commitments",
+    "topic": "Infrastructure",
+    "questions": [
+      "DCQ-004",
+      "DCQ-005",
+      "DCQ-006"
+    ],
+    "source": "https://www.utah.gov/pmn/sitemap/notice/1126090.html",
+    "portal": "https://archives.utah.gov/transparency-services/open-records-portal/",
+    "records": "Road, water, wastewater, and electrical infrastructure impact studies or cost estimates for the Skyline, Pinnacle and Google/Prism proposals, including developer contribution agreements, bond or security requirements, maintenance obligations, public financing forecasts and policies identifying which expenses are paid by developers versus public entities.",
+    "period": "January 1, 2026 to the date this request is processed"
+  }
+]

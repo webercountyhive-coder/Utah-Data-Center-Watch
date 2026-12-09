@@ -1,0 +1,24 @@
+UTAH HIVE · RECORDS REQUEST CENTER — REVIEW PACKAGE · December 9, 2026
+
+REVIEW: Open requests.html locally to view the new page. It includes six agency-specific editable GRAMA templates, links to official filing instructions, sources and question IDs. It DOES NOT send requests or store user data.
+
+REPLACE these five existing website pages (navigation-only additions):
+  index.html
+  projects.html
+  companies.html
+  records.html
+  questions.html
+
+ADD:
+  requests.html
+  data/questions.json
+  data/questions.csv
+  data/record-requests.json
+  data/record-requests.csv
+
+Upload these extracted files/folders to the root of the EXISTING webercountyhive-coder/Utah-Data-Center-Watch repository. Do not upload to the Master Index. Do not replace/delete any other existing content. If a website file has been edited since this package was prepared, compare edits before replacing it.
+
+DATA SAFETY: The existing 51-question JSON/CSV are included because GitHub did not show them in the repository during the December 9 check. All record request statuses start 'Not filed'. Don't claim a request was submitted until the actual submitter confirms it.
+
+OFFICIAL GRAMA INFORMATION: https://archives.utah.gov/transparency-services/government-records-access/faq/
+MASTER INDEX: Not modified. These pages preserve existing subject-index hierarchy.
