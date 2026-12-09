@@ -1,0 +1,17 @@
+UTAH HIVE POLITICS — DATA CENTER WATCH UPLOAD
+December 9, 2026
+
+TARGET GITHUB REPOSITORY:
+https://github.com/webercountyhive-coder/Utah-Data-Center-Watch
+
+1. Upload the contents of this ZIP at the ROOT of the repository, not inside an extra folder.
+2. Replace index.html with the version in this package (same branding, expanded navigation).
+3. Upload projects.html, companies.html, records.html, and the data/, research/, companies/ and diagrams/ folders.
+4. Keep existing unrelated files. Do not delete or reset research history.
+5. In Repository Settings > Pages, publish from main branch / (root) if GitHub Pages is not already enabled.
+6. Test https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/ .
+7. Later: in weber-county-hive/-weber-county-hive-index, edit ONLY weber-hive-master-data.js to add the card from MASTER-INDEX-ADD-LATER.txt.
+
+The Master Index is NOT included as a replacement file. Its existing Dewey-like shelves, featured case files, search and cards stay unchanged.
+
+Evidence caution: the raw data register preserves entries under research review. A permit applicant is not necessarily an owner, an agenda is not approval, and associated energy facilities are not separate data center campuses.

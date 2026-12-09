@@ -1,0 +1,18 @@
+flowchart TB
+  C["Cobalt Critical Infrastructure LLC<br/>Named CUP applicant"]
+  P["Prism Performance LLC<br/>Named CUP applicant"]
+  S["Skyline Campus<br/>CUP 2026-16"]
+  N["Pinnacle Campus<br/>CUP 2026-17"]
+  G["Google Data Center<br/>CUP 2026-18"]
+  B["Google Solar & BESS<br/>CUP 2026-21<br/>Separate energy application"]
+  BC["Beaver County Commission<br/>Permitting / resolution agenda"]
+  U["UIPA resolution<br/>Considered on Dec 1 agenda<br/>Outcome not yet verified"]
+  C -->|"named applicant"| S
+  C -->|"named applicant"| N
+  P -->|"named applicant"| G
+  P -->|"named applicant"| B
+  BC -->|"agenda included"| S
+  BC -->|"agenda included"| N
+  BC -->|"agenda included"| G
+  BC -->|"agenda included"| B
+  BC -.->|"resolution listed; result unverified"| U

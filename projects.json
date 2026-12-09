@@ -1,0 +1,121 @@
+[
+  {
+    "id": "P001",
+    "name": "Skyline Data Center Campus",
+    "county": "Beaver",
+    "applicant_or_named_parties": "Cobalt Critical Infrastructure LLC",
+    "permit_or_record": "CUP 2026-16",
+    "source_ids": [
+      "beaver_nov17",
+      "beaver_dec1",
+      "water"
+    ],
+    "stage": "application or notification documented; final disposition unverified",
+    "ownership_status": "beneficial ownership not verified",
+    "financial_obligations": "unverified",
+    "water_supply": "unverified",
+    "power_supply": "unverified",
+    "review_state": "not approved for publication"
+  },
+  {
+    "id": "P002",
+    "name": "Pinnacle Data Center Campus",
+    "county": "Beaver",
+    "applicant_or_named_parties": "Cobalt Critical Infrastructure LLC",
+    "permit_or_record": "CUP 2026-17",
+    "source_ids": [
+      "beaver_nov17",
+      "beaver_dec1",
+      "water"
+    ],
+    "stage": "application or notification documented; final disposition unverified",
+    "ownership_status": "beneficial ownership not verified",
+    "financial_obligations": "unverified",
+    "water_supply": "unverified",
+    "power_supply": "unverified",
+    "review_state": "not approved for publication"
+  },
+  {
+    "id": "P003",
+    "name": "Google Data Center (Prism application)",
+    "county": "Beaver",
+    "applicant_or_named_parties": "Prism Performance LLC",
+    "permit_or_record": "CUP 2026-18",
+    "source_ids": [
+      "beaver_nov17",
+      "beaver_dec1",
+      "water"
+    ],
+    "stage": "application or notification documented; final disposition unverified",
+    "ownership_status": "beneficial ownership not verified",
+    "financial_obligations": "unverified",
+    "water_supply": "unverified",
+    "power_supply": "unverified",
+    "review_state": "not approved for publication"
+  },
+  {
+    "id": "P004",
+    "name": "Google Solar & BESS",
+    "county": "Beaver",
+    "applicant_or_named_parties": "Prism Performance LLC",
+    "permit_or_record": "CUP 2026-21 \u2014 associated energy application, NOT a separately verified data center",
+    "source_ids": [
+      "beaver_dec1"
+    ],
+    "stage": "application or notification documented; final disposition unverified",
+    "ownership_status": "beneficial ownership not verified",
+    "financial_obligations": "unverified",
+    "water_supply": "unverified",
+    "power_supply": "unverified",
+    "review_state": "not approved for publication"
+  },
+  {
+    "id": "P005",
+    "name": "Raceway Energy Campus",
+    "county": "Carbon",
+    "applicant_or_named_parties": "SITLA; Valar Atomics Inc.",
+    "permit_or_record": "CUP consideration; parcel 2A-1292-016S",
+    "source_ids": [
+      "carbon_valar",
+      "water"
+    ],
+    "stage": "application or notification documented; final disposition unverified",
+    "ownership_status": "beneficial ownership not verified",
+    "financial_obligations": "unverified",
+    "water_supply": "unverified",
+    "power_supply": "unverified",
+    "review_state": "not approved for publication"
+  },
+  {
+    "id": "P006",
+    "name": "High Desert Tech Park",
+    "county": "Carbon",
+    "applicant_or_named_parties": "Not yet checked against original permit application",
+    "permit_or_record": "State land-use notification",
+    "source_ids": [
+      "water"
+    ],
+    "stage": "application or notification documented; final disposition unverified",
+    "ownership_status": "beneficial ownership not verified",
+    "financial_obligations": "unverified",
+    "water_supply": "unverified",
+    "power_supply": "unverified",
+    "review_state": "not approved for publication"
+  },
+  {
+    "id": "P007",
+    "name": "Joule",
+    "county": "Millard",
+    "applicant_or_named_parties": "Applicant/beneficial owner not verified",
+    "permit_or_record": "State preconstruction report",
+    "source_ids": [
+      "water"
+    ],
+    "stage": "application or notification documented; final disposition unverified",
+    "ownership_status": "beneficial ownership not verified",
+    "financial_obligations": "unverified",
+    "water_supply": "unverified",
+    "power_supply": "unverified",
+    "review_state": "not approved for publication"
+  }
+]

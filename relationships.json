@@ -1,0 +1,50 @@
+[
+  {
+    "subject": "E001",
+    "predicate": "named permit applicant for",
+    "object": "P001",
+    "evidence": "Beaver County commission agenda item CUP 2026-16",
+    "source_id": "beaver_nov17",
+    "status": "documented in agenda"
+  },
+  {
+    "subject": "E001",
+    "predicate": "named permit applicant for",
+    "object": "P002",
+    "evidence": "Beaver County commission agenda item CUP 2026-17",
+    "source_id": "beaver_nov17",
+    "status": "documented in agenda"
+  },
+  {
+    "subject": "E002",
+    "predicate": "named permit applicant for",
+    "object": "P003",
+    "evidence": "Beaver County commission agenda item CUP 2026-18",
+    "source_id": "beaver_nov17",
+    "status": "documented in agenda"
+  },
+  {
+    "subject": "E002",
+    "predicate": "named permit applicant for",
+    "object": "P004",
+    "evidence": "Beaver County commission agenda item CUP 2026-21",
+    "source_id": "beaver_dec1",
+    "status": "documented in agenda"
+  },
+  {
+    "subject": "E004",
+    "predicate": "named party on CUP notice for",
+    "object": "P005",
+    "evidence": "Carbon County notice identifies SITLA and Valar Atomics Inc.",
+    "source_id": "carbon_valar",
+    "status": "documented in notice"
+  },
+  {
+    "subject": "E005",
+    "predicate": "named party on CUP notice for",
+    "object": "P005",
+    "evidence": "Carbon County notice identifies SITLA and Valar Atomics Inc.",
+    "source_id": "carbon_valar",
+    "status": "documented in notice"
+  }
+]

@@ -1,0 +1,8 @@
+LATER — SINGLE ENTRY TO INSERT INTO REPOS ARRAY IN
+weber-county-hive/-weber-county-hive-index/weber-hive-master-data.js
+
+Place immediately before the existing Data-Centers entry, leave all existing entries unchanged:
+
+  { title:"Utah Data Center Watch", desc:"Project and company records, permits, source documents and connections across Utah data center investigations.", url:"https://webercountyhive-coder.github.io/Utah-Data-Center-Watch/", color:"#A9822F", group:"land" },
+
+This uses the existing land shelf and preserves the Master Index's established indexing structure.

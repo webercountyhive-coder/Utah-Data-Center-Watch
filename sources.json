@@ -1,0 +1,32 @@
+[
+  {
+    "id": "beaver_nov17",
+    "url": "https://www.utah.gov/pmn/sitemap/notice/1123503.html",
+    "type": "Utah primary government source",
+    "checked": "2026-12-09"
+  },
+  {
+    "id": "beaver_dec1",
+    "url": "https://www.utah.gov/pmn/sitemap/notice/1126090.html",
+    "type": "Utah primary government source",
+    "checked": "2026-12-09"
+  },
+  {
+    "id": "carbon_valar",
+    "url": "https://www.utah.gov/pmn/sitemap/notice/1121867.html",
+    "type": "Utah primary government source",
+    "checked": "2026-12-09"
+  },
+  {
+    "id": "water",
+    "url": "https://waterrights.utah.gov/data-centers/reports/",
+    "type": "Utah primary government source",
+    "checked": "2026-12-09"
+  },
+  {
+    "id": "external",
+    "url": "https://utahdatacentertracker.com/",
+    "type": "third-party lead tracker",
+    "checked": "2026-12-09"
+  }
+]

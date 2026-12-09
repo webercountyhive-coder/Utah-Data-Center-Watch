@@ -1,0 +1,103 @@
+[
+  {
+    "id": "E001",
+    "name": "Cobalt Critical Infrastructure LLC",
+    "role": "permit applicant",
+    "project_ids": [
+      "P001",
+      "P002"
+    ],
+    "source_ids": [
+      "beaver_nov17",
+      "beaver_dec1"
+    ],
+    "parent_entity": "not verified",
+    "beneficial_owners": "not verified"
+  },
+  {
+    "id": "E002",
+    "name": "Prism Performance LLC",
+    "role": "permit applicant",
+    "project_ids": [
+      "P003",
+      "P004"
+    ],
+    "source_ids": [
+      "beaver_nov17",
+      "beaver_dec1"
+    ],
+    "parent_entity": "not verified",
+    "beneficial_owners": "not verified"
+  },
+  {
+    "id": "E003",
+    "name": "Beaver County Commission",
+    "role": "local government decision body",
+    "project_ids": [
+      "P001",
+      "P002",
+      "P003",
+      "P004"
+    ],
+    "source_ids": [
+      "beaver_nov17",
+      "beaver_dec1"
+    ],
+    "parent_entity": "not verified",
+    "beneficial_owners": "not verified"
+  },
+  {
+    "id": "E004",
+    "name": "Valar Atomics Inc.",
+    "role": "permit-related applicant listed in county notice",
+    "project_ids": [
+      "P005"
+    ],
+    "source_ids": [
+      "carbon_valar"
+    ],
+    "parent_entity": "not verified",
+    "beneficial_owners": "not verified"
+  },
+  {
+    "id": "E005",
+    "name": "SITLA",
+    "role": "state trust land entity named in county notice",
+    "project_ids": [
+      "P005"
+    ],
+    "source_ids": [
+      "carbon_valar"
+    ],
+    "parent_entity": "not verified",
+    "beneficial_owners": "not verified"
+  },
+  {
+    "id": "E006",
+    "name": "Carbon County Planning Commission",
+    "role": "local land-use reviewing body",
+    "project_ids": [
+      "P005"
+    ],
+    "source_ids": [
+      "carbon_valar"
+    ],
+    "parent_entity": "not verified",
+    "beneficial_owners": "not verified"
+  },
+  {
+    "id": "E007",
+    "name": "Google",
+    "role": "named project association, exact legal arrangements unverified",
+    "project_ids": [
+      "P003",
+      "P004"
+    ],
+    "source_ids": [
+      "beaver_nov17",
+      "beaver_dec1"
+    ],
+    "parent_entity": "not verified",
+    "beneficial_owners": "not verified"
+  }
+]
