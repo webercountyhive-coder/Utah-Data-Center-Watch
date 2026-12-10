@@ -27,6 +27,10 @@
  }
  for(const r of records){if(!r.sourceLabel)r.sourceLabel="Substack ↗";if(!r.source)r.source="substack";}
  for(const x of catalog)records.push(x);
+ const entities=window.HIVE_ENCYCLOPEDIA_ENTRIES||[];
+ for(const entry of entities){
+   records.push({title:entry.name+" ("+entry.call+")",url:"https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#"+encodeURIComponent(entry.id),category:"Follow the Connections",sourceLabel:entry.type==="person"?"Hive Encyclopedia · Person ↗":"Hive Encyclopedia · Organization ↗",shelf:"Hive Encyclopedia",path:entry.id,callCode:entry.call,status:"Existing encyclopedia entry"});
+ }
  function categorize(t){
   t=t.toLowerCase();
   if(/stratos|nuclear|solar|data center|water|lake|grid|power|energy|milford|prism|cobalt|river|land/.test(t))return "Land, Water & Energy";
@@ -40,9 +44,9 @@
  const summary=document.querySelector('#library .summary');
  if(summary)summary.textContent="Search the connected Hive catalog: published Substack links and actual GitHub page files. Each subject shows five results until expanded. Filename-derived titles and uncertain article matches remain flagged for review.";
  const note=document.querySelector('main .note');
- if(note)note.textContent="Search coverage: "+c.flat().length+" repository sections, "+catalog.length+" GitHub HTML pages and "+(allPosts.length+preserve.size)+" Substack/preview entries before URL deduplication. Some titles are inferred from filenames; dates, duplicate status and individual live links require verification. Original Hive catalog numbers have not been changed.";
+ if(note)note.textContent="Search coverage: "+c.flat().length+" repository sections, "+catalog.length+" GitHub HTML pages and "+(allPosts.length+preserve.size)+" Substack/preview entries before URL deduplication. Also indexed: "+entities.length+" original Hive Encyclopedia people and organizations. Some titles are inferred from filenames; dates, duplicate status and individual live links require verification. Original Hive catalog numbers have not been changed.";
  const qbox=document.querySelector('#q');if(qbox)qbox.placeholder="Search titles, counties, projects, filenames…";
  const h=document.querySelector('#library-heading');if(h)h.textContent="Find Hive articles & research";
- window.HIVE_LIBRARY_TOTALS={repositories:c.flat().length,githubPages:catalog.length,substackCandidates:allPosts.length,substackNew:addedPosts,total:records.length};
+ window.HIVE_LIBRARY_TOTALS={repositories:c.flat().length,githubPages:catalog.length,encyclopediaEntries:entities.length,substackCandidates:allPosts.length,substackNew:addedPosts,total:records.length};
  render();
 })();
